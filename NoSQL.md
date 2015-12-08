@@ -6,7 +6,8 @@ CAP (triangle):
 * Available
 * Partition tolerant
 
-DYNAMO -> data identified by key ((position) hashed time and data <- location from master)
+DYNAMO -> data identified by key ((position) hashed time and data <- location from master)  
+       -> buckets/bucket/links/link
 
 Type | Replication/No Sharding | Repl/Sharding | Dynamo
 KV | Redis | CoachBase | Riak
